@@ -10,4 +10,5 @@ npm run release
 cd publish
 npm publish
 ```
+- [创建 tag](https://github.com/matai-tech/periodic-table/releases)
 
